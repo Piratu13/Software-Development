@@ -1,0 +1,30 @@
+{
+    "Python Programming": {
+        "Module_name": "Python Programming",
+        "Component_count": 2,
+        "Components": [
+            {
+                "name": "Coursework",
+                "weight": 40.0
+            },
+            {
+                "name": "Final Exam",
+                "weight": 60.0
+            }
+        ]
+    },
+    "Logo Logo": {
+        "Module_name": "Logo Logo",
+        "Component_count": 2,
+        "Components": [
+            {
+                "name": "Sdsd",
+                "weight": 50.0
+            },
+            {
+                "name": "Sfsf",
+                "weight": 50.0
+            }
+        ]
+    }
+}
