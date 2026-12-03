@@ -26,5 +26,19 @@
                 "weight": 50.0
             }
         ]
+    },
+    "Final Integration Test": {
+        "Module_name": "Final Integration Test",
+        "Component_count": 2,
+        "Components": [
+            {
+                "name": "Courswork",
+                "weight": 40.0
+            },
+            {
+                "name": "Final Exam",
+                "weight": 60.0
+            }
+        ]
     }
 }
