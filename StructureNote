@@ -1,0 +1,23 @@
+STUDENT GRADING SYSTEM
+│
+├── 1. Imports
+│
+├── 2. Helper functions
+│   ├── round_to_category()
+│   ├── determine_category()
+│   ├── get_valid_score()
+│   ├── calculate_overall_score()
+│   ├── get_student_name()
+│   ├── get_student_dob()
+│   ├── calculate_student_age()
+│   └── validate_student_record()  ← KEEP THIS
+│
+├── 3. main()
+│
+├── 4. advanced(filename)          ← NEXT TO BUILD
+│
+└── 5. Execution cells
+    ├── main()
+    └── advanced("StudentData.txt")
+
+    Add the output cells on the setup_module() function to display the module name and number of assessment components entered by the user.

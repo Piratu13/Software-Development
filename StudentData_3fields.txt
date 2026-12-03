@@ -1,0 +1,4 @@
+# SAMPLE DATA - THREE-FIELD COMPATIBILITY TEST
+# Student ID,Full Name,Date of Birth
+07,Sarah Johnson,2001-04-15
+12,Daniel Parker,1999-08-20
